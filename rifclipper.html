@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RifClipper – RifLive Studio</title>
+<style>
+  :root { --bg:#0e0f13; --card:#171922; --text:#e9eaf0; --muted:#a3a7b7; --accent:#ff3d6e; --line:#262a36; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+  header, main, footer { max-width:880px; margin:0 auto; padding:0 20px; }
+  nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; padding:22px 0; border-bottom:1px solid var(--line); }
+  nav .brand { font-weight:700; font-size:1.15rem; margin-right:auto; color:var(--text); text-decoration:none; }
+  nav a { color:var(--muted); text-decoration:none; }
+  nav a:hover { color:var(--text); }
+  h1 { font-size:2.2rem; margin:48px 0 8px; }
+  h2 { margin-top:36px; font-size:1.3rem; }
+  .lead { color:var(--muted); font-size:1.1rem; }
+  ol, ul { padding-left:22px; }
+  li { margin-bottom:8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin-top:16px; }
+  a { color:var(--accent); }
+  footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:56px; padding:22px 20px 40px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="index.html">RifLive Studio</a>
+    <a href="index.html">Home</a>
+    <a href="rifclipper.html">RifClipper</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</header>
+<main>
+  <h1>RifClipper</h1>
+  <p class="lead">RifClipper is a desktop application that helps creators and clipping teams turn long videos into short, vertical clips and publish them to their own YouTube and TikTok accounts.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Choose source videos.</strong> The user adds videos or channels whose content they own or have permission to clip.</li>
+    <li><strong>Find highlights.</strong> RifClipper transcribes the video and uses AI to suggest the most engaging moments.</li>
+    <li><strong>Create clips.</strong> Highlights are cut into 9:16 vertical clips with captions and credit to the original creator.</li>
+    <li><strong>Review and publish.</strong> The user connects their own YouTube and TikTok accounts and publishes clips, with a daily limit of a few posts per account.</li>
+  </ol>
+
+  <h2>Connecting your accounts</h2>
+  <div class="card">
+    <p><strong>YouTube:</strong> RifClipper uses Google sign-in (OAuth) and the YouTube Data API only to upload clips to the channel you authorize.</p>
+    <p><strong>TikTok:</strong> RifClipper uses Login with TikTok and the Content Posting API to read your basic profile (display name and avatar, so you can see which account is connected) and to upload or publish clips to the account you authorize.</p>
+    <p>You can disconnect at any time from inside RifClipper, from your Google account permissions, or from TikTok's "Manage app permissions" settings.</p>
+  </div>
+
+  <h2>Content rules</h2>
+  <p>RifClipper is intended for content the user owns or has permission to use. Every clip credits the original creator. See our <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions or requests: <a href="mailto:riflivestudio-support@googlegroups.com">riflivestudio-support@googlegroups.com</a></p>
+</main>
+<footer>
+  &copy; 2026 RifLive Studio &times; Edelweiss Management &middot;
+  <a href="privacy.html">Privacy Policy</a> &middot;
+  <a href="terms.html">Terms of Service</a>
+</footer>
+</body>
+</html>

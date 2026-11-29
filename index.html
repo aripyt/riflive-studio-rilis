@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RifLive Studio</title>
+<style>
+  :root { --bg:#0e0f13; --card:#171922; --text:#e9eaf0; --muted:#a3a7b7; --accent:#ff3d6e; --line:#262a36; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header, main, footer { max-width:880px; margin:0 auto; padding:0 20px; }
+  nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; padding:22px 0; border-bottom:1px solid var(--line); }
+  nav .brand { font-weight:700; font-size:1.15rem; margin-right:auto; color:var(--text); text-decoration:none; }
+  nav a { color:var(--muted); text-decoration:none; }
+  nav a:hover { color:var(--text); }
+  h1 { font-size:2.2rem; margin:48px 0 8px; }
+  .lead { color:var(--muted); font-size:1.1rem; margin:0 0 36px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .card h2 { margin:0 0 8px; font-size:1.25rem; }
+  .card p { color:var(--muted); margin:0 0 14px; }
+  .card a { color:var(--accent); text-decoration:none; font-weight:600; }
+  footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:56px; padding:22px 20px 40px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="index.html">RifLive Studio</a>
+    <a href="index.html">Home</a>
+    <a href="rifclipper.html">RifClipper</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</header>
+<main>
+  <h1>RifLive Studio</h1>
+  <p class="lead">Tools for content creators and live streamers, by RifLive Studio &times; Edelweiss Management.</p>
+  <div class="grid">
+    <div class="card">
+      <h2>RifLive</h2>
+      <p>A desktop companion for TikTok LIVE streamers: interactive alerts and overlays that make live streams more engaging.</p>
+      <a href="https://github.com/aripyt/riflive-studio-rilis">Download &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>RifClipper</h2>
+      <p>A desktop tool that turns long-form videos into short vertical clips and publishes them to the creator's own YouTube and TikTok accounts.</p>
+      <a href="rifclipper.html">Learn more &rarr;</a>
+    </div>
+  </div>
+</main>
+<footer>
+  &copy; 2026 RifLive Studio &times; Edelweiss Management &middot;
+  <a href="privacy.html">Privacy Policy</a> &middot;
+  <a href="terms.html">Terms of Service</a> &middot;
+  Contact: <a href="mailto:riflivestudio-support@googlegroups.com">riflivestudio-support@googlegroups.com</a>
+</footer>
+</body>
+</html>
